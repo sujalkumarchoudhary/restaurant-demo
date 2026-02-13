@@ -4,6 +4,8 @@
 
 ---
 
+## Live Preview: [restaurant-demo](https://restaurant-demo.takhos.com/)
+
 ## 👋 About This Project
 
 This demonstration application serves as a showcase for the premium web development capabilities of **[Takhos](https://takhos.com)**. It exemplifies our commitment to creating immersive, high-performance digital experiences that not only look stunning but also drive user engagement.
